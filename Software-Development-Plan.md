@@ -65,7 +65,9 @@ Iteration | Milestone
 * Github Flow to manage development using branches
 * Unit testing and code review of all code
 * Retrospective at the end of each week. A summary of findings is added to each Iteration Plan.
-# Technology and Tools
+
+## Technology and Tools
+
 * Python - programming language for server-side web application.
 * Django web framework used for the application.
 * Python extensions as needed, such as python-decouple to externalize configuration.
