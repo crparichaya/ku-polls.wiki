@@ -6,7 +6,7 @@ how long it will take
 resources you need
 milestones and other ways to measure progress
 The application will be implemented in 3 iterations. Each iteration has a duration of 1 week.
-# Timeline
+## Timeline
 <html>
 <body>
 <!--StartFragment-->
@@ -57,7 +57,7 @@ Iteration | Milestone
 </body>
 </html>
 
-# Software Process
+## Software Process
 
 * Iterative and Incremental Development with 1 week iterations
 * Iteration plan with goal, milestones, and tasks updated before start of each iteration
@@ -74,7 +74,7 @@ Iteration | Milestone
 * Github Project for backlog, tasks, and work management.
 * Pydev IDE (Eclipse) for coding.
 
-# Open Issues
+## Open Issues
 
 * How to respond to Pull Requests on an individual project?
 * Do we have time to add deployment to a cloud service?
