@@ -12,4 +12,5 @@ It is a web app that illustrates polls questions, and also allows a user to sele
 6. The question is create by admin.
 
 ## Tasks
+
 ## Evaluation Criteria
