@@ -57,6 +57,7 @@ Iteration | Milestone
 </body>
 </html>
 # Software Process
+
 * Iterative and Incremental Development with 1 week iterations
 * Iteration plan with goal, milestones, and tasks updated before start of each iteration
 * Project board and Issue Tracker are kept up-to-date and show actual status
@@ -71,6 +72,8 @@ Iteration | Milestone
 * Github Wiki for project documents.
 * Github Project for backlog, tasks, and work management.
 * Pydev IDE (Eclipse) for coding.
+
 # Open Issues
+
 * How to respond to Pull Requests on an individual project?
 * Do we have time to add deployment to a cloud service?
