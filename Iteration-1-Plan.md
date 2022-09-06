@@ -9,7 +9,7 @@ It is a web app that illustrates polls questions, and also allows a user to sele
 3. Visitors can select which one that they are going to answer and then submit the vote button.
 4. Visitors can see the result of which one is getting more votes.
 5. Polls question and choice are saved to a database.
-6. The question is create by admin.
+6. The question is created by the admin.
 
 ## Tasks
 
