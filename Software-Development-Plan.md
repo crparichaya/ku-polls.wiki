@@ -37,3 +37,22 @@ Iteration | Features
 <!--EndFragment-->
 </body>
 </html>
+
+### Milestones
+<html>
+<body>
+<!--StartFragment-->
+
+Iteration | Milestone
+:--: | --
+1 | Application displays a list of active polls and allows voting on each poll.
+  | Application shows total "votes" for each choice in a poll. Results are persistent across restart.
+2 | Ending date of a poll is enforced.
+  | User can easily return to polls list from any page. Does not need to use browser "Back" button.
+  | If a URL of unpublished poll is entered, user is redirected to polls list page.
+3 | Users can login and logout.
+  | Logged-in users can vote, but allowed only 1 vote per poll. User can change his/her vote on a poll.
+
+<!--EndFragment-->
+</body>
+</html>
