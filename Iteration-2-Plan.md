@@ -9,3 +9,9 @@ The aim of iteration2 is to enhance the navigation and page layout, and also add
   ``is_published`` returns True if the current date is on or after the question’s publication date. Use local date/time, not UTC!
 
   ``can_vote`` returns True if voting is allowed for this question
+
+## Retrospective Summary
+
+> Review your work and what you learned about applying a process and/or technology.
+
+> Summarize what you learned here. This is a reminder to yourself and aid other students.
